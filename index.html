@@ -582,7 +582,7 @@
                     displayCveView(dataStore.cveViewData);
                     displayNginxCveView(dataStore.nginxCveViewData);
 
-                    showStatus('CSV processed successfully! Found columns processed.', 'success');
+                    showStatus('Success!', 'success');
                     elements.outputSection.style.display = 'block';
                 } catch (error) {
                     showStatus(`Error processing CSV: ${error.message}`, 'error');
@@ -799,10 +799,10 @@
                         serviceName: entry.serviceName,
                         uniqueCveCount: entry.uniqueCves.size,
                         cveDetails: entry.cveDetails.sort((a, b) => b.severityLevel - a.severityLevel),
-                        criticalCount: entry.severityCounts.Critical,
-                        highCount: entry.severityCounts.High,
-                        mediumCount: entry.severityCounts.Medium,
-                        lowCount: entry.severityCounts.Low
+                        Critical: entry.severityCounts.Critical,
+                        High: entry.severityCounts.High,
+                        Medium: entry.severityCounts.Medium,
+                        Low: entry.severityCounts.Low
                     }))
                     .sort((a, b) => b.uniqueCveCount - a.uniqueCveCount);
             }
@@ -989,10 +989,10 @@
                             return `
                                 <tr class="clickable-row">
                                     <td>${item.serviceName}</td>
-                                    <td class="severity-critical">${item.criticalCount}</td>
-                                    <td class="severity-high">${item.highCount}</td>
-                                    <td class="severity-medium">${item.mediumCount}</td>
-                                    <td class="severity-low">${item.lowCount}</td>
+                                    <td class="severity-critical">${item.Critical}</td>
+                                    <td class="severity-high">${item.High}</td>
+                                    <td class="severity-medium">${item.Medium}</td>
+                                    <td class="severity-low">${item.Low}</td>
                                     <td><span class="clickable">${item.uniqueCveCount}</span></td>
                                 </tr>
                                 <tr class="cve-details-row">
