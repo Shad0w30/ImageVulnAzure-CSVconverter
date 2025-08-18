@@ -436,7 +436,7 @@
                     <button class="tab-button active" data-tab="summaryView">Vulnerability Summary</button>
                     <button class="tab-button" data-tab="serviceView">Service View</button>
                     <button class="tab-button" data-tab="cveView">CVE View</button>
-                    <button class="tab-button" data-tab="nginxView">Nginx View</button>
+                    <button class="tab-button" data-tab="nginxView">Nginx</button>
                 </div>
                 
                 <div id="summaryView" class="tab-content active">
@@ -445,14 +445,14 @@
                         <div class="summary-grid" id="mainStats"></div>
                         <div class="severity-grid" id="severityStats"></div>
                     </div>
-                    <button id="downloadSummaryBtn" class="download-btn">Download Summary CSV</button>
+                    <button id="downloadSummaryBtn" class="download-btn">Download Summary</button>
                 </div>
                 
                 <div id="serviceView" class="tab-content">
                     <div class="table-header">
                         <div class="table-title">Service View</div>
                     </div>
-                    <button id="downloadServiceBtn" class="download-btn">Download Service View CSV</button>
+                    <button id="downloadServiceBtn" class="download-btn">Download Service Details</button>
                     <div id="serviceTableContainer"></div>
                 </div>
                 
@@ -460,7 +460,7 @@
                     <div class="table-header">
                         <div class="table-title">CVE View</div>
                     </div>
-                    <button id="downloadCveBtn" class="download-btn">Download CVE View CSV</button>
+                    <button id="downloadCveBtn" class="download-btn">Download CVE Details</button>
                     <div id="cveTableContainer"></div>
                 </div>
                 
@@ -475,9 +475,9 @@
                             </div>
                         </div>
                         
-                        <div class="nginx-toggle" data-target="nginxCveView">Nginx CVE View</div>
+                        <div class="nginx-toggle" data-target="nginxCveView">CVE View</div>
                         <div id="nginxCveView" class="nginx-content">
-                            <button id="downloadNginxCveBtn" class="download-btn">Download Nginx CVE View CSV</button>
+                            <button id="downloadNginxCveBtn" class="download-btn">Download CVE Details</button>
                             <div id="nginxCveTableContainer"></div>
                         </div>
                     </div>
